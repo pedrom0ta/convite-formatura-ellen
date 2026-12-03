@@ -12,7 +12,7 @@
 <section class="details" id="festa" aria-labelledby="title"><article class="sheet"><div class="frame"></div><svg class="party-art" viewBox="22 33 895 1410" preserveAspectRatio="none" aria-hidden="true" focusable="false">
 <defs>
 <linearGradient id="metal"><stop stop-color="#99601b"/><stop offset=".27" stop-color="#d7952a"/><stop offset=".44" stop-color="#ffe0a0"/><stop offset=".58" stop-color="#ab6714"/><stop offset=".83" stop-color="#daa243"/><stop offset="1" stop-color="#965513"/></linearGradient>
-<path id="spark" d="M0-15Q2-2 11 0Q2 2 0 16Q-2 3-11 0Q-2-2 0-15Z"/>
+<path id="foil-star-shape" d="M12 2Q13.6 13 22 16Q14 18.3 12 30Q10.1 19 2 16Q10 12.8 12 2Z" fill="#fff0c9" stroke="#aa6714" stroke-width="3.1" stroke-linejoin="round"/>
 <path id="rays" d="M0 1l-4-22m15 18 8-37m5 40 22-17"/>
 <clipPath id="mirror"><ellipse cx="146" cy="1031" rx="74" ry="76"/></clipPath>
 <clipPath id="bowl"><path d="M734 1000Q789 1016 871 996Q857 1054 798 1056Q755 1050 734 1000Z"/></clipPath>
@@ -23,30 +23,59 @@
 <linearGradient id="beam"><stop stop-color="#ffe5a0" stop-opacity="0"/><stop offset=".5" stop-color="#ffecbe" stop-opacity=".8"/><stop offset="1" stop-color="#ffe5a0" stop-opacity="0"/></linearGradient>
 </defs>
 <g class="ribbons" fill="url(#metal)">
-<path d="M55 384q43-65 92-33l-5 7q-46-19-87 44Z"/>
-<path d="M884 335q-69 4-79 47q-5 16 10 28q17 16-26 11q-44-6-63 28q-22 40 9 55q-28-26 4-55q16-15 54-15q48 1 25-29q-24-26 66-54Z"/>
-<path d="M125 732q-28-32-39-6q-13 25 23 31q57 9-13 66q80-47 24-72q-43-11-28-26q8-8 22 9Z"/>
-<path d="M59 1246q20-24 48-24q38 1 28-20q-12-17-29 13q9-33 27-23q26 22-8 40q-39 9-66 33Z"/>
-<path d="M747 1329q42 19 68-39q14-36-4-32q-17 7 11 30q17 15 42 4q-22 22-54-1q-29-26-10-32q26-11 25 21q-8 67-78 49Z"/>
+<path transform="translate(212.16 80.4) scale(.76)" d="M884 335q-69 4-79 47q-5 16 10 28q17 16-26 11q-44-6-63 28q-22 40 9 55q-28-26 4-55q16-15 54-15q48 1 25-29q-24-26 66-54Z"/>
+<path transform="translate(21.25 166) scale(.77)" d="M125 732q-28-32-39-6q-13 25 23 31q57 9-13 66q80-47 24-72q-43-11-28-26q8-8 22 9Z"/>
 </g>
-<g class="confetti" fill="url(#metal)">
-<path d="m139 476 12 4-6 16-12-5Z"/><path d="m803 537 8-4 9 15-10 5Z"/><path d="m155 678 13 4-8 15-12-4Z"/><path d="m836 771 13-12 8 10-14 13Z"/><path d="m667 998 10-14 9 5-11 15Z"/><path d="m829 1225 10-9 13 15-10 9Z"/>
+<g class="left-art" transform="translate(14 18) scale(.87)"><g class="diploma-body">
+<g stroke="#75162a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Continuous wrist contours pass behind the rolled parchment. -->
+  <g fill="none" stroke-width="3.8">
+    <path d="M112 416C126 382 151 353 169 324C183 302 197 277 192 254Q190 243 182 234"/>
+    <path d="M187 427C190 389 200 350 218 319Q231 297 245 280"/>
+  </g>
+  <path fill="#f6dfb9" stroke-width="5.5" d="M96 177C85 169 89 150 101 135C113 120 129 115 138 125C173 163 219 211 302 253C311 261 304 279 294 291C285 303 273 310 265 304C219 257 157 210 96 177Z"/>
+  <g fill="none" stroke-width="3.8">
+    <path d="M97 173C109 179 134 145 136 128M99 168C97 157 110 139 123 136C132 134 119 153 113 159L123 165"/>
+    <path d="M106 173Q126 173 143 157L181 220M269 302Q283 293 302 259"/>
+  </g>
+  <g stroke="#a66a19" fill="url(#metal)" stroke-width="2">
+    <path d="M174 222Q189 198 205 187L214 198Q197 209 184 230Z"/>
+    <path fill-rule="evenodd" d="M181 226C157 205 113 215 114 243C115 265 151 270 181 226ZM170 225C143 217 121 234 125 245C131 256 151 247 170 225Z"/>
+    <path d="M180 226Q182 250 174 270L169 265L164 272Q164 248 176 226Z"/>
+  </g>
+  <g fill="#f5dab1" stroke-width="4.5">
+    <path d="M202 187Q212 177 220 186Q225 195 220 207Q216 216 211 212Q206 210 208 201L201 191Z"/>
+    <path d="M221 191Q233 181 239 194Q242 202 236 215Q231 224 225 218Q222 214 225 204Z"/>
+    <path d="M239 200Q251 194 255 205Q258 213 249 225Q241 232 237 225Q235 222 240 213Z"/>
+    <path d="M254 214Q266 210 267 220Q266 230 258 236Q250 241 247 233Q247 228 253 222Z"/>
+  </g>
 </g>
-<g class="left-art"><g class="diploma-body">
-<image href="assets/festa/diploma.webp" x="81" y="112" width="232" height="320"/>
 <path class="bow-tail" fill="url(#metal)" d="M179 231q-3 34-24 55q-17 20-34 17l-8 10 2-18q15 1 28-11q22-24 36-53Z"/>
 <use class="rays" href="#rays" transform="translate(213 145) rotate(12)"/>
 </g></g>
-<g class="right-art"><image class="sparkling" href="assets/festa/brilhos.webp" x="637" y="119" width="216" height="193"/></g>
-<g class="left-art"><g class="pendant"><image href="assets/festa/globo.webp" x="62" y="829" width="170" height="287"/>
+<g class="right-art" transform="translate(79 20) scale(.90)"><image class="sparkling" href="assets/festa/brilhos.webp" x="637" y="119" width="216" height="193"/></g>
+<g class="left-art" transform="translate(15 130) scale(.87)"><g class="pendant"><image href="assets/festa/globo.webp" x="62" y="829" width="170" height="287"/>
 <g clip-path="url(#mirror)"><rect class="motion-fx sweep" x="60" y="949" width="36" height="170" fill="url(#beam)"/><g class="mirror-light" fill="#e4aa46" opacity=".54"><path d="m95 985 15 3-5 18-13-3Zm20 48 19 2-1 20-19-3Zm23 47 18 1-2 16-14-1Zm24-94 18-2 6 19-20 3Z"/></g></g></g></g>
-<g class="right-art"><g class="glass"><image mask="url(#without-fruit)"  href="assets/festa/taca.webp" x="724" y="950" width="158" height="238"/><g class="motion-fx" clip-path="url(#bowl)"><path class="liquid" fill="#d99535" opacity=".36" d="M719 1013q36-11 72-1t95-5v53H719Z"/>
+<g class="right-art toast-placement" transform="matrix(.87 0 0 .87 68 142)"><g class="glass"><image mask="url(#without-fruit)"  href="assets/festa/taca.webp" x="724" y="950" width="158" height="238"/><g class="motion-fx" clip-path="url(#bowl)"><path class="liquid" fill="#d99535" opacity=".36" d="M719 1013q36-11 72-1t95-5v53H719Z"/>
 <g fill="none" stroke="#fff0bd" stroke-width="2"><circle class="bubble" cx="762" cy="1038" r="3"/><circle class="bubble" cx="779" cy="1044" r="2"/><circle class="bubble" cx="852" cy="1036" r="3"/></g></g><g class="cherries"><image clip-path="url(#fruit)"  href="assets/festa/taca.webp" x="724" y="950" width="158" height="238"/></g></g><g class="notes n0"><image clip-path="url(#note-one)" href="assets/festa/notas.webp" x="768" y="829" width="95" height="107"/></g><g class="notes n1"><image clip-path="url(#note-two)" href="assets/festa/notas.webp" x="768" y="829" width="95" height="107"/></g></g>
-<g class="little-stars" stroke="#a6671e" fill="#ffe2a1" stroke-width="3"><use href="#spark" x="95" y="1133"/><use href="#spark" x="246" y="1000"/><use href="#spark" transform="translate(707 977) scale(.67)"/></g>
-<path class="sparkling" fill="none" stroke="#74132a" stroke-width="4" d="m121 559 13 18 23-12-13 22 16 16-24-4-13 22-1-25-20-3 20-12Z"/>
-</svg><div class="content"><span class="event-mark" aria-hidden="true"><img src="assets/festa/monograma.webp" alt=""></span>
+
+</svg><svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:11%;top:31%;width:3.38%;--period:9.8s;--phase:-0.0000s;--lift:-8px;--drift:2px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:84%;top:39%;width:2.73%;--period:12.6s;--phase:-0.6120s;--lift:-11px;--drift:-3px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:12%;top:54%;width:2.86%;--period:9.8s;--phase:-1.4000s;--lift:-14px;--drift:4px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:88%;top:60%;width:3.12%;--period:12.6s;--phase:-2.4120s;--lift:-17px;--drift:-2px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:11%;top:84%;width:2.47%;--period:9.8s;--phase:-2.8000s;--lift:-9px;--drift:2px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:88%;top:87%;width:3.38%;--period:12.6s;--phase:-4.2120s;--lift:-12px;--drift:-3px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:34%;top:11%;width:2.73%;--period:9.8s;--phase:-4.2000s;--lift:-15px;--drift:4px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:83%;top:22%;width:2.86%;--period:12.6s;--phase:-6.0120s;--lift:-18px;--drift:-2px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:9%;top:43%;width:3.12%;--period:9.8s;--phase:-5.6000s;--lift:-10px;--drift:2px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:89%;top:49%;width:2.47%;--period:12.6s;--phase:-7.8120s;--lift:-13px;--drift:-3px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:23%;top:69%;width:3.38%;--period:9.8s;--phase:-7.0000s;--lift:-16px;--drift:4px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:68%;top:12%;width:2.73%;--period:12.6s;--phase:-9.6120s;--lift:-8px;--drift:-2px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:82%;top:77%;width:2.86%;--period:9.8s;--phase:-8.4000s;--lift:-11px;--drift:2px"><use href="#foil-star-shape"/></svg>
+<svg class="foil-star" aria-hidden="true" viewBox="0 0 24 32" style="left:29%;top:90%;width:3.12%;--period:12.6s;--phase:-11.4120s;--lift:-14px;--drift:-3px"><use href="#foil-star-shape"/></svg>
+<div class="content"><span class="event-mark" aria-hidden="true"><img src="assets/festa/monograma.webp" alt=""></span>
 <h1 id="title">Festa de<br>Formatura da <em>Ellen</em></h1><i class="divider" aria-hidden="true">✦</i>
 <ul><li><svg viewBox="0 0 24 24"><path d="M12 22s8-9 8-14A8 8 0 004 8c0 5 8 14 8 14Z"/><circle cx="12" cy="8" r="2.5"/></svg>Local: Araci FestHall</li>
 <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 5v7l5 3"/></svg>Horário: 21h</li>
-<li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18"/></svg>Data: 19 de dezembro</li></ul><svg class="event-cap" viewBox="0 0 112 72" aria-hidden="true"><defs><clipPath id="cord"><path id="tassel" d="M86 38h18v34H86Z"/></clipPath><mask id="cap-body"><rect width="112" height="72" fill="white"/><use href="#tassel" fill="black"/></mask></defs><image href="assets/festa/capelo.webp" width="112" height="72" mask="url(#cap-body)"/><g class="cord"><image href="assets/festa/capelo.webp" width="112" height="72" clip-path="url(#cord)"/></g></svg><p class="invite">Venha celebrar<br> com a gente!</p><a class="rsvp" role="link" aria-disabled="true">CONFIRME SUA PRESENÇA</a></div></article><div class="corners"></div><img class="endseal" src="assets/lacre.png" alt=""></section>
+<li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18"/></svg>Data: 19 de dezembro</li></ul><p class="invite">Venha celebrar<br> com a gente!</p><a class="rsvp" role="link" aria-disabled="true">CONFIRME SUA PRESENÇA</a></div></article><div class="corners"></div><img class="endseal" src="assets/lacre.png" alt=""></section>
 </main><script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/config.js"></script><script src="js/festa-motion.js"></script><script src="js/convite.js"></script></body></html>
